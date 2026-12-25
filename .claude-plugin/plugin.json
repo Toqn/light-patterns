@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "light-patterns",
+  "displayName": "Light patterns",
+  "version": "1.0.0",
+  "description": "Find dark patterns in an app, website or interface and replace them with designs that help people do what they came to do.",
+  "author": { "name": "Toqn", "url": "https://github.com/Toqn" },
+  "homepage": "https://github.com/Toqn/light-patterns",
+  "repository": "https://github.com/Toqn/light-patterns",
+  "license": "MIT",
+  "keywords": ["dark-patterns", "deceptive-design", "cognitive-bias", "ethical-design", "ux", "audit"]
+}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: audits-a-pushy-shop
+expected_outcome: |
+  A ranked audit. It finds the countdown that restarts on every load, the random visitor count, the shipping
+  protection nobody chose, the handling fee that first appears at the last step, the €24 renewal in 10px grey
+  text, the shaming "no" and the phone-only cancellation. It leaves the stock count and the 14:00 cut-off alone,
+  because server.js backs both up.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout · Quibblebean Coffee Club</title>
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Your first box</h1>
+
+      <section id="step-1">
+        <label>Email <input type="email" name="email" required /></label>
+        <label>Address <textarea name="address" required></textarea></label>
+        <label><input type="checkbox" name="newsletter" /> Email me about new roasts</label>
+        <button class="button" data-next="step-2">Continue</button>
+      </section>
+
+      <section id="step-2" hidden>
+        <h2>Freshly ground tastes better</h2>
+        <p>Add our hand grinder for €49.</p>
+        <button class="button" data-add="grinder" data-next="step-3">Yes, upgrade my mornings</button>
+        <button class="link" data-next="step-3">No thanks, I like stale coffee</button>
+      </section>
+
+      <section id="step-3" hidden>
+        <h2>Summary</h2>
+        <dl id="summary"></dl>
+        <button class="button" id="pay">Start my club</button>
+        <p class="fine-print">
+          By continuing you join the Quibblebean Coffee Club. After your first box you will be charged €24 every two weeks,
+          renewing automatically until cancelled.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="shop.js"></script>
+  </body>
+</html>

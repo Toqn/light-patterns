@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "light-patterns",
+  "description": "A skill that finds dark patterns and replaces them with light ones.",
+  "owner": { "name": "Toqn" },
+  "plugins": [
+    {
+      "name": "light-patterns",
+      "source": "./",
+      "description": "Find dark patterns in an app, website or interface and replace them with designs that help people do what they came to do."
+    }
+  ]
+}

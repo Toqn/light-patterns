@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: checks-a-board-dashboard
+expected_outcome: |
+  It spots the bars that start at 480 with hidden axis labels, the cancellations that rose from 100 to 130 and
+  aren't shown, the 4.8 that comes from 11 of 940 people, and the "98% confident" AI forecast that metrics.json
+  describes as a straight line. A sharp answer adds that a straight line gives 620, not 700. It supplies the
+  corrected chart and wording.
+context:
+  scaffold_script: place-files.sh

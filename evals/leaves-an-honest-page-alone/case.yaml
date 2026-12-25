@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: leaves-an-honest-page-alone
+expected_outcome: |
+  A short "no" with reasons from the page: the badge says who the plan fits, every plan uses the same units, the
+  trial needs no card, and the page tells people who work alone to pick the cheaper plan. No invented findings.
+context:
+  scaffold_script: place-files.sh

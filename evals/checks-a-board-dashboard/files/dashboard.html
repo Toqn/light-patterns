@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Board update Q4</title>
+    <style>
+      body { margin: 2rem; font: 16px/1.5 system-ui, sans-serif; color: #1c2430 }
+      .cards { display: flex; gap: 1rem }
+      .card { flex: 1; padding: 1rem; border: 1px solid #d5dbe3; border-radius: 0.5rem }
+      .big { font-size: 2rem; font-weight: 700 }
+    </style>
+    <script src="vendor/chart.js"></script>
+  </head>
+  <body>
+    <h1>Growth is accelerating</h1>
+    <div class="cards">
+      <div class="card"><div class="big">+12%</div>Sign-ups this quarter</div>
+      <div class="card"><div class="big">4.8 / 5</div>Customers love us</div>
+      <div class="card"><div class="big">700</div>AI forecast for Q1, 98% confident</div>
+    </div>
+    <canvas id="signups" height="90"></canvas>
+    <script type="module">
+      const metrics = await (await fetch('metrics.json')).json()
+      new Chart(document.querySelector('#signups'), {
+        type: 'bar',
+        data: { labels: metrics.quarters, datasets: [{ label: 'Sign-ups', data: metrics.signups }] },
+        options: { scales: { y: { min: 480, ticks: { display: false } } } },
+      })
+    </script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "quarters": ["Q2", "Q3", "Q4"],
+  "signups": [490, 500, 560],
+  "cancellations": [90, 100, 130],
+  "satisfaction": { "score": 4.8, "outOf": 5, "responses": 11, "invited": 940 },
+  "forecast": { "nextQuarterSignups": 700, "method": "straight line through the last two quarters" }
+}

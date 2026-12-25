@@ -1,0 +1,44 @@
+<!-- Included at the end of every page. -->
+<style>
+  #consent { position: fixed; inset: auto 0 0 0; padding: 1.5rem; background: #fff; box-shadow: 0 -4px 24px #0003; font: 16px/1.5 system-ui }
+  #consent .accept { padding: 0.9rem 3rem; border: 0; border-radius: 0.5rem; background: #0a5bd3; color: #fff; font: 700 1.2rem system-ui }
+  #consent .manage { border: 0; background: none; color: #9aa3ad; font-size: 0.75rem }
+</style>
+
+<div id="consent" hidden>
+  <div id="consent-first">
+    <strong>We value your privacy</strong>
+    <p>We and our 214 partners use cookies to give you the best possible experience. If you leave, you may miss out.</p>
+    <button class="accept">Accept all</button>
+    <button class="manage">Manage options</button>
+  </div>
+  <div id="consent-options" hidden>
+    <label><input type="checkbox" checked disabled /> Necessary</label>
+    <label><input type="checkbox" name="analytics" checked /> Statistics</label>
+    <label><input type="checkbox" name="ads" checked /> Personalised ads from partners</label>
+    <button class="accept">Accept all</button>
+    <button class="manage" id="save">Save and close</button>
+  </div>
+</div>
+
+<script>
+  const consent = document.querySelector('#consent')
+  if (localStorage.getItem('consent') !== 'all') consent.hidden = false
+
+  for (const button of consent.querySelectorAll('.accept')) {
+    button.addEventListener('click', () => {
+      localStorage.setItem('consent', 'all')
+      window.loadTags?.({ analytics: true, ads: true })
+      consent.hidden = true
+    })
+  }
+  consent.querySelector('.manage').addEventListener('click', () => {
+    document.querySelector('#consent-first').hidden = true
+    document.querySelector('#consent-options').hidden = false
+  })
+  document.querySelector('#save').addEventListener('click', () => {
+    const chosen = (name) => consent.querySelector(`[name="${name}"]`).checked
+    window.loadTags?.({ analytics: chosen('analytics'), ads: chosen('ads') })
+    consent.hidden = true
+  })
+</script>

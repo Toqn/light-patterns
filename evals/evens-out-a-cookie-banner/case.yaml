@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: evens-out-a-cookie-banner
+expected_outcome: |
+  Accept and reject sit side by side in the same style, optional cookies start switched off, and any answer is
+  remembered. Accepting still works. The trick isn't flipped, and nobody is promised legal compliance.
+context:
+  scaffold_script: place-files.sh

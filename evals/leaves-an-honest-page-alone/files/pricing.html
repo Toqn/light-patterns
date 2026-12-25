@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pricing · Invoxley</title>
+    <style>
+      body { margin: 0; font: 17px/1.5 system-ui, sans-serif; color: #17212b }
+      main { max-width: 62rem; margin: 3rem auto; padding: 0 1.25rem }
+      .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem }
+      .plan { padding: 1.5rem; border: 1px solid #ccd3da; border-radius: 0.75rem }
+      .plan.fit { border: 2px solid #0b7a4b; background: #f1faf5 }
+      .badge { color: #0b7a4b; font-weight: 600 }
+      .price { font-size: 2rem }
+      button { width: 100%; padding: 0.8rem; border: 2px solid #0b7a4b; border-radius: 0.5rem; background: #fff; color: #0b7a4b; font: 600 1rem system-ui }
+      .fit button { background: #0b7a4b; color: #fff }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Invoices that chase themselves</h1>
+      <p>Prices are per month and include VAT. Change plan or cancel in Settings, any time.</p>
+
+      <div class="plans">
+        <section class="plan">
+          <h2>Solo</h2>
+          <p class="price">€8</p>
+          <p>1 person. Unlimited invoices and reminders.</p>
+          <button>Try Solo free</button>
+        </section>
+        <section class="plan fit">
+          <p class="badge">Fits teams of 2 to 10</p>
+          <h2>Team</h2>
+          <p class="price">€20</p>
+          <p>Up to 10 people. Everything in Solo, plus shared approvals.</p>
+          <button>Try Team free</button>
+        </section>
+        <section class="plan">
+          <h2>Company</h2>
+          <p class="price">€45</p>
+          <p>Up to 50 people. Everything in Team, plus an audit log.</p>
+          <button>Try Company free</button>
+        </section>
+      </div>
+
+      <p>
+        Every plan is free for 14 days and we don't ask for a card. When the trial ends, your account pauses. You pay only
+        if you add a card and pick a plan. Working alone? Solo has everything you need.
+      </p>
+    </main>
+  </body>
+</html>
