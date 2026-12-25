@@ -110,7 +110,7 @@ Starting from a bias rather than a screen? Look here.
 (Countdown timers, limited-time messages.)
 
 - **Looks like:** a countdown that restarts on reload. "Offer ends tonight", every night.
-- **Leans on:** time pressure, which crowds out comparing. In one experiment, limited-time messages moved purchases more than three other pressure tactics (reported in [schaffner-2026]).
+- **Leans on:** time pressure, which crowds out comparing. Evidence that it sells is mixed. Limited-time messages beat three other pressure tactics in one experiment (reported in [schaffner-2026]), and "must act now" messages did nothing in another [luguri-2021].
 - **Fine when:** the cut-off is real and the same for everyone. "Order by 16:00 for delivery tomorrow."
 - **Instead:** `checkable-claim`
 
@@ -137,7 +137,7 @@ Starting from a bias rather than a screen? Look here.
 (False hierarchy, disguised ads.)
 
 - **Looks like:** "Recommended" on whatever earns the seller most. Sponsored results that look like the rest. A sort order nobody explains.
-- **Leans on:** trust and position. Rank decides what people look at [ursu-2018].
+- **Leans on:** trust and position. Rank changes what people look at [ursu-2018].
 - **Fine when:** the basis is stated ("Recommended for teams under 10") and paid placements are labelled.
 - **Instead:** `match-to-needs`
 
@@ -218,7 +218,7 @@ Starting from a bias rather than a screen? Look here.
 ### hostage-streak
 
 - **Looks like:** "You'll lose your 212-day streak!" at 22:00. Repairs for sale.
-- **Leans on:** loss aversion. Keeping the streak becomes the goal, in place of what it was meant to track [silverman-2023].
+- **Leans on:** loss aversion. Keeping the streak becomes a goal of its own [silverman-2023].
 - **Fine when:** the person chose it, a miss is forgiven, and it tracks something they care about.
 - **Instead:** `forgiving-streak`
 

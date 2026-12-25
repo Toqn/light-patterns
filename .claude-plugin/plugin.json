@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "light-patterns",
   "displayName": "Light patterns",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find dark patterns in an app, website or interface and replace them with designs that help people do what they came to do.",
   "author": { "name": "Toqn", "url": "https://github.com/Toqn" },
   "homepage": "https://github.com/Toqn/light-patterns",

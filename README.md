@@ -40,7 +40,7 @@ You get findings ranked by harm, each with the place in the code, the reason it 
 
 Designers have used "light patterns" informally since at least [2017](https://medium.com/klickux/ux-light-patterns-a5fb4550db16). Research talks about bright patterns ([Graßl et al., 2021](https://doi.org/10.33621/jdsr.v3i1.54); [Sandhaus, 2023](https://arxiv.org/abs/2304.01157)) and fair patterns ([Potel-Saville & Da Rocha, 2024](https://doi.org/10.1007/978-3-031-61089-9_7)).
 
-One finding from that work shapes this skill. Steering people towards the "right" choice can cost them the same sense of control as steering them towards the wrong one. So a light pattern makes the choice even, and leaves it to them.
+Bright patterns push people towards the option that's better for them. In Graßl's experiment that worked, but the authors warn that it may lead to the same unreflective clicks. This skill stops a step earlier: a light pattern makes the choice even, and leaves it to the person.
 
 ## Limits
 

@@ -18,7 +18,7 @@ For consent, upsells and any yes or no.
 - **Do:** put the options on the same screen, in the same size and style, with the same number of steps. Label each with what it does.
 - **Example:** `[Accept all] [Reject all]`, then a link, "Choose by purpose". `[Add insurance, €12] [Continue without insurance]`
 - **Evidence:** in a cookie field experiment, the best site-by-site design left no option hidden [farronato-2025].
-- **Turns dark when:** you make the "wrong" answer harder to protect people from themselves. That works too, and costs them the same sense of control [grassl-2021].
+- **Turns dark when:** you make the "wrong" answer harder to protect people from themselves. That works too [grassl-2021], but it's still a push, and it can get you clicks nobody thought about.
 
 ### ask-plainly
 
@@ -80,7 +80,7 @@ For plans, products, search results and long lists of settings.
 
 - **Do:** use the same units everywhere. Ask what matters, filter on it, and explain the match. Say how results are sorted, and label anything paid for.
 - **Example:** "You said 3 people and offline use. That's Basic. Team adds audit logs, which you didn't ask for."
-- **Evidence:** overload comes from complexity and unclear needs more than from the number of options [chernev-2015].
+- **Evidence:** large ranges overwhelm people when the options are complex or they don't know what they want [chernev-2015].
 - **Turns dark when:** every answer leads to the expensive plan.
 
 ## Paying and leaving
@@ -120,7 +120,7 @@ For feeds, video, games and lists.
 
 - **Do:** give things an end. Leave autoplay off until someone turns it on. Show how long something takes before it starts.
 - **Example:** "That's everything since yesterday." `[Older posts]`
-- **Evidence:** turning autoplay off cut viewing by 21 minutes a day [schaffner-2025]. Lists and "already read" labels reduced mindless scrolling [baughan-2022]. Both studies were small.
+- **Evidence:** turning autoplay off cut viewing by 21 minutes a day [schaffner-2025]. Lists and "already read" labels made people zone out less [baughan-2022]. Both studies were small.
 - **Turns dark when:** the "stop" is a three-second countdown to the next episode.
 
 ### self-set-limits
@@ -165,7 +165,7 @@ For notifications, badges and email.
 
 - **Do:** notify people about things they asked for or that another person did. Offer a summary at a time they pick. Let them stop each kind in one tap, and all of them in one more.
 - **Example:** "Direct messages right away. Everything else at 18:00."
-- **Evidence:** contested. Three batches a day helped in one experiment [fitz-2019]. Switching notifications off did nothing useful in another [dekker-2025]. So ask people what they want.
+- **Evidence:** contested. Three batches a day helped in one experiment [fitz-2019]. In another, a week without notifications didn't change phone use, and people feared missing out more [dekker-2025]. So ask people what they want.
 - **Turns dark when:** there are so many categories that nobody can turn them all off.
 
 ## Trust

@@ -99,7 +99,7 @@ Say it again next to the last button, at normal size, and let the button say wha
 
 **What they see:** an offer that ends in 15 minutes. The clock starts again on every visit, and nothing changes when it reaches zero. "People looking at this right now" is a random number between 25 and 54.
 
-**Why it works on people:** time pressure and other people's interest crowd out comparing. In one experiment, limited-time messages moved purchases more than three other pressure tactics (reported in [Schaffner et al., 2026](https://doi.org/10.1145/3772318.3790383)).
+**Why it works on people:** time pressure and other people's interest crowd out comparing. How well it sells is less clear. Limited-time messages beat three other pressure tactics in one experiment (reported in [Schaffner et al., 2026](https://doi.org/10.1145/3772318.3790383)), and "must act now" messages did nothing in another ([Luguri & Strahilevitz, 2021](https://doi.org/10.1093/jla/laaa006)).
 
 **Do this instead:** delete both. You already have two true reasons to order today, so give them the space.
 
