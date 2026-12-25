@@ -32,7 +32,7 @@ You get findings ranked by harm, each with the place in the code, the reason it 
 
 - [33 dark patterns](skills/light-patterns/references/patterns.md), by step in the journey and by bias, each with the honest design it's easily confused with
 - [21 light patterns](skills/light-patterns/references/light-patterns.md) to use instead, and the point where each one turns dark
-- [53 sources](skills/light-patterns/references/evidence.md), each with how far to trust it, plus popular claims to avoid
+- [54 sources](skills/light-patterns/references/evidence.md), each with how far to trust it, plus popular claims to avoid
 - [Rules in the EU, UK, US and India](skills/light-patterns/references/law.md), checked in December 2026
 - A code scanner that lists places to read, and a script that compares buttons on a live page
 

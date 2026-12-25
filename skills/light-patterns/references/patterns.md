@@ -38,7 +38,7 @@ Starting from a bias rather than a screen? Look here.
 ### hidden-refusal
 
 - **Looks like:** "Accept all" is one tap. Saying no takes "Manage options" and three more screens.
-- **Leans on:** effort. Hiding "Reject all" cut rejections by 68% in a field experiment, while colour and order barely mattered [farronato-2025].
+- **Leans on:** effort. In a US cookie experiment, moving "Reject all" off the first screen cut rejections by 12.9 percentage points from a 19% baseline. Colour and order had smaller effects [farronato-2025].
 - **Fine when:** accept and reject sit side by side and "Customise" is the extra step.
 - **Instead:** `even-choice`
 
@@ -56,7 +56,7 @@ Starting from a bias rather than a screen? Look here.
 (Confirmshaming.)
 
 - **Looks like:** "No thanks, I hate saving money."
-- **Leans on:** guilt and self-image. In one experiment a shaming screen won about a quarter of the sign-ups. The preselected screen before it, with no direct "no", won most of the others [luguri-2021].
+- **Leans on:** guilt and self-image. In a test of a fictitious protection plan, 19.6% accepted when the refusal implied they didn't care about their data, compared with 14.8% with neutral wording [luguri-2021].
 - **Fine when:** the label states a real consequence. "Skip. You won't get delivery texts."
 - **Instead:** `even-choice`
 
@@ -74,7 +74,7 @@ Starting from a bias rather than a screen? Look here.
 (Nagging.)
 
 - **Looks like:** the only answers are "Yes" and "Not now", and the question is back next week.
-- **Leans on:** fatigue. Direct evidence is scarce, but EU law names it (see [law.md](law.md)).
+- **Leans on:** fatigue. Direct evidence is scarce, but the EU Digital Services Act names it as a topic for guidance on covered platforms (see [law.md](law.md)).
 - **Fine when:** something that matters has changed, or the person starts a task that needs it.
 - **Instead:** `remembered-no`
 
@@ -110,8 +110,8 @@ Starting from a bias rather than a screen? Look here.
 (Countdown timers, limited-time messages.)
 
 - **Looks like:** a countdown that restarts on reload. "Offer ends tonight", every night.
-- **Leans on:** time pressure, which crowds out comparing. Evidence that it sells is mixed. Limited-time messages beat three other pressure tactics in one experiment (reported in [schaffner-2026]), and "must act now" messages did nothing in another [luguri-2021].
-- **Fine when:** the cut-off is real and the same for everyone. "Order by 16:00 for delivery tomorrow."
+- **Leans on:** time pressure. Evidence on purchase decisions is mixed. Limited-time messages beat three other pressure tactics in one experiment (reported in [schaffner-2026]). Another found no significant increase in acceptance with a scarcity message and one-minute countdown [luguri-2021].
+- **Fine when:** the deadline is real, its basis is clear and it holds on a return visit. A personal trial can end on a different date for each person.
 - **Instead:** `checkable-claim`
 
 ### borrowed-crowd
@@ -128,7 +128,7 @@ Starting from a bias rather than a screen? Look here.
 (Fake discounts, reference pricing.)
 
 - **Looks like:** "Was €199" for a price nobody was charged. A plan that exists to make another look cheap.
-- **Leans on:** anchoring, which is well supported for numbers people compare against [schley-2026]. Fake original prices went with higher spending at one retailer [ngwe-2018].
+- **Leans on:** anchoring, which is well supported for numbers people compare against [schley-2026]. Higher list prices went with higher estimated willingness to pay at one retailer [ngwe-2018].
 - **Fine when:** the earlier price was really charged, recently, and the page says when.
 - **Instead:** `checkable-claim`
 
@@ -144,7 +144,7 @@ Starting from a bias rather than a screen? Look here.
 ### one-sided-frame
 
 - **Looks like:** "Halves your risk" without "from 2 in 1,000 to 1 in 1,000". Benefits in the headline, costs in a footnote.
-- **Leans on:** framing, and how hard risks are to read as percentages [mcdowell-2017].
+- **Leans on:** framing. In health studies, relative risk reductions made the same benefits look larger than absolute reductions did [akl-2011].
 - **Fine when:** gains and costs share the same spot, size and units.
 - **Instead:** `both-sides`
 
@@ -164,7 +164,7 @@ Starting from a bias rather than a screen? Look here.
 (Drip pricing.)
 
 - **Looks like:** a mandatory service fee that first appears at the last step.
-- **Leans on:** effort already spent and the first price seen. People shown fees late spent about 21% more [blake-2021].
+- **Leans on:** effort already spent and the first price seen. On StubHub, showing fees late raised revenue per visitor by about 21%, partly because more visitors bought tickets [blake-2021].
 - **Fine when:** the charge depends on a choice still to come, such as delivery speed, and the page says so from the start.
 - **Instead:** `whole-price-first`
 
@@ -182,7 +182,7 @@ Starting from a bias rather than a screen? Look here.
 (Hidden subscription, forced continuity.)
 
 - **Looks like:** "Start free" in large type, "then €79 a year, renews automatically" in small grey type.
-- **Leans on:** inattention now and inertia later. Inertia roughly doubles what subscription sellers earn [einav-2025].
+- **Leans on:** inattention now and inertia later. In card data, cancellations rose when people had to renew actively [einav-2025].
 - **Fine when:** amount, date and renewal sit next to the button at a readable size.
 - **Instead:** `honest-renewal`
 
@@ -211,7 +211,7 @@ Starting from a bias rather than a screen? Look here.
 (Infinite scroll, autoplay.)
 
 - **Looks like:** a feed with no end. The next episode starting by itself.
-- **Leans on:** habit, with no cue to stop. Turning off Netflix's autoplay cut viewing by 21 minutes a day [schaffner-2025].
+- **Leans on:** habit, with no cue to stop. In a Netflix experiment, viewing rose in both groups, by 21 minutes less per day in the group that turned autoplay off [schaffner-2025].
 - **Fine when:** the person built the queue, or is working through something such as a map or a log search.
 - **Instead:** `stopping-points`
 
@@ -250,7 +250,7 @@ Starting from a bias rather than a screen? Look here.
 (Roach motel, hard to cancel.)
 
 - **Looks like:** join online, leave by phone. No cancel link in settings. Five screens and a survey.
-- **Leans on:** effort and inertia. Obstruction raised acceptance of a product offer from 49% to 61% in one experiment (reported in [schaffner-2026]).
+- **Leans on:** effort and inertia. Active renewal went with more cancellations in card data [einav-2025]. The effect of this particular barrier is a design judgement.
 - **Fine when:** there's one confirmation step, and it says what will happen.
 - **Instead:** `same-door-exit`
 

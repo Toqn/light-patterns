@@ -1,0 +1,7 @@
+Proposal for next quarter
+
+Move "Reject all" into Settings and keep "Accept all" on the first screen.
+
+Farronato, Fradkin and Lin found that this gave sites 68 percentage points more
+consent. Every lost rejection becomes an acceptance. We should expect the
+same lift on our site.

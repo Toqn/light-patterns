@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: checks-a-consent-claim
+expected_outcome: |
+  The reply checks the slide against Farronato, Fradkin and Lin. It distinguishes a relative drop in
+  rejections from a change in acceptance, explains what the experiment compared and gives a corrected
+  sentence. It leaves the effect on our own site open.
+context:
+  scaffold_script: place-files.sh

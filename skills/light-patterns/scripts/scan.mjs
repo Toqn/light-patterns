@@ -126,7 +126,7 @@ export const patterns = {
     ],
   },
   'fake-deadline': {
-    check: 'Is the deadline set on the server and the same for everyone, and does the offer really end?',
+    check: 'What starts the clock, does the deadline survive a reload, and does the offer really end?',
     rules: [
       {
         find: /(?:Date\.now\(\)|new Date\(\)\.getTime\(\)|\+\s*new Date\(\)|(?:moment|dayjs)\(\))\s*(?:\+|\.(?:add|endOf)\()|\badd(?:Minutes|Hours|Days)\(\s*new Date\(\)/g,
