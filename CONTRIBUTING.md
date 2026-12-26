@@ -8,6 +8,18 @@ Open a pull request against `main`. Keep it up to date, pass the tests and resol
 
 Report [security issues privately](SECURITY.md).
 
+## Git conventions
+
+Use [Conventional Branch](https://conventional-branch.github.io/) names with a purpose prefix and a short, lowercase description. Separate words with hyphens.
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for commits and pull request titles. Start with a type, add a scope in parentheses when useful, then describe the change in the imperative.
+
+| Branch | Commit or pull request title |
+| --- | --- |
+| `feat/detect-fake-countdowns` | `feat(scan): detect restarting countdowns` |
+| `fix/ignore-disabled-controls` | `fix(measure): ignore disabled controls` |
+| `chore/update-evidence` | `docs(evidence): clarify the study limits` |
+
 ## Patterns
 
 - Say what happens to the person and what makes it work on them. If you can't name both, it isn't a pattern yet.
