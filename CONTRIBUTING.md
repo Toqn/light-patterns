@@ -2,6 +2,12 @@
 
 Corrections, new patterns and better evidence are all welcome. Small pull requests with one purpose are the easiest to review.
 
+## Pull requests
+
+Open a pull request against `main`. Keep it up to date, pass the tests and resolve review conversations. For contributions from anyone other than @toqn, GitHub requires @toqn's approval. Changes to the diff after approval require another review.
+
+Report [security issues privately](SECURITY.md).
+
 ## Patterns
 
 - Say what happens to the person and what makes it work on them. If you can't name both, it isn't a pattern yet.
@@ -27,3 +33,5 @@ Use invented companies, and check that the name really is free: search for it an
 ## Tests
 
 Run `node --test`. You need Node 18 or later, and Chrome for the button measurements.
+
+If you change the skill packaging, also run `claude plugin validate .` and `claude plugin validate .claude-plugin/marketplace.json`.
