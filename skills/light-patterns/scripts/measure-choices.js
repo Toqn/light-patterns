@@ -4,8 +4,8 @@
 //
 //   measureChoices(['#accept', 'Reject all'])
 //
-// Each target is a CSS selector or the option's own text. Plain text works too, such as the small
-// print beside a button. It reads the page and changes nothing.
+// Use a CSS selector or an exact button label (case insensitive). Use selectors for plain text,
+// such as the small print beside a button. The keyboard flag estimates whether Tab can reach it.
 // It looks inside open shadow roots. If a banner sits in an iframe, run it in that frame.
 
 globalThis.measureChoices = function measureChoices(targets) {
@@ -19,26 +19,38 @@ globalThis.measureChoices = function measureChoices(targets) {
   for (const root of roots) {
     for (const element of root.querySelectorAll('*')) if (element.shadowRoot) roots.push(element.shadowRoot)
   }
-  const textOf = (element) => (element.innerText || element.value || element.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ')
+  const textOf = (element) => {
+    // Only button inputs use their value as a label. Never use a filled field as option text.
+    let text
+    if (element.matches('input[type="submit"], input[type="button"], input[type="reset"]')) text = element.value
+    else if (!element.matches('input, textarea, select, option') && !element.isContentEditable) text = element.innerText
+    return (text || element.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ')
+  }
   const isVisible = (element) => {
     const { width, height } = element.getBoundingClientRect()
     const shown = element.checkVisibility?.({ checkOpacity: true, checkVisibilityCSS: true }) ?? getComputedStyle(element).visibility === 'visible'
     return width > 0 && height > 0 && shown
   }
   const find = (target) => {
-    for (const root of roots) {
-      try {
-        const element = root.querySelector(target)
-        if (element) return element
-      } catch {
-        break // Not a selector, so treat it as text.
-      }
+    try {
+      const matches = roots.flatMap((root) => [...root.querySelectorAll(target)])
+      if (matches.length) return matches.find(isVisible) ?? matches[0]
+    } catch {
+      // Not a selector, so treat it as text.
     }
-    const wanted = target.trim().toLowerCase()
+    const wanted = target.trim().replace(/\s+/g, ' ').toLowerCase()
+    if (!wanted) return
     const options = roots.flatMap((root) => [...root.querySelectorAll(CLICKABLE)])
     const exact = options.filter((element) => textOf(element).toLowerCase() === wanted)
-    const partial = options.filter((element) => textOf(element).toLowerCase().includes(wanted))
-    return exact.find(isVisible) ?? exact[0] ?? partial.find(isVisible) ?? partial[0]
+    return exact.find(isVisible) ?? exact[0]
+  }
+  const parentOf = (node) => node.assignedSlot ?? node.parentElement ?? node.getRootNode().host
+  const inTabOrder = (control) => {
+    if (control.tabIndex < 0 || control.matches(':disabled')) return false
+    // An opacity-zero checkbox can still take focus via its visible label.
+    if (!control.getClientRects().length || getComputedStyle(control).visibility !== 'visible') return false
+    for (let node = control; node; node = parentOf(node)) if (node.inert) return false
+    return true
   }
 
   // Reading colours the way they end up on screen
@@ -61,7 +73,7 @@ globalThis.measureChoices = function measureChoices(targets) {
   // Paints outwards from the element until nothing shows through. Returns null over an image or gradient.
   const colorOnScreen = (element, ownColor) => {
     let color = ownColor
-    for (let node = element; node; node = node.assignedSlot ?? node.parentElement ?? node.getRootNode().host) {
+    for (let node = element; node; node = parentOf(node)) {
       const style = getComputedStyle(node)
       if (color[3] < 1 && style.backgroundImage !== 'none') return null
       color = layer(color, toRgba(style.backgroundColor))
@@ -92,7 +104,7 @@ globalThis.measureChoices = function measureChoices(targets) {
     const box = element.getBoundingClientRect()
     const style = getComputedStyle(element)
     const background = colorOnScreen(element, CLEAR)
-    const parent = element.parentElement ?? element.getRootNode().host
+    const parent = parentOf(element)
     const control = element.control ?? element // A label stands for its checkbox.
     const clickable = element.matches(CLICKABLE) || style.cursor === 'pointer'
     return {
@@ -108,7 +120,7 @@ globalThis.measureChoices = function measureChoices(targets) {
       textWeight: Number(style.fontWeight),
       textContrast: contrast(colorOnScreen(element, toRgba(style.color)), background),
       fillContrast: parent ? contrast(background, colorOnScreen(parent, CLEAR)) : null, // 1 means no fill of its own
-      keyboard: clickable ? control.tabIndex >= 0 && !control.disabled : null,
+      keyboard: clickable ? inTabOrder(control) : null,
       box,
     }
   })
@@ -123,10 +135,10 @@ globalThis.measureChoices = function measureChoices(targets) {
 
   const differences = []
   for (const item of options) {
-    if (!item.found) differences.push(`"${item.option}" isn't on this screen. Look for it behind another step.`)
+    if (!item.found) differences.push(`No match for "${item.option}". Check the label, selector and frame.`)
     else if (!item.visible) differences.push(`"${item.option}" is in the page but can't be seen.`)
     else if (item.needsScrolling) differences.push(`"${item.option}" is out of view until you scroll.`)
-    if (item.keyboard === false) differences.push(`"${item.option}" can't be reached with the keyboard.`)
+    if (item.keyboard === false) differences.push(`"${item.option}" may be skipped by Tab. Check keyboard navigation.`)
   }
   for (const [key, label] of [['area', 'area'], ['textSize', 'text size'], ['textContrast', 'text contrast'], ['fillContrast', 'fill contrast']]) {
     const comparable = shown.filter((option) => option.clickable || key.startsWith('text'))

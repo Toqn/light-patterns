@@ -3,7 +3,7 @@ import { execFileSync, spawnSync } from 'node:child_process'
 import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 import test, { after } from 'node:test'
 import { patterns, scanText } from '../skills/light-patterns/scripts/scan.mjs'
 
@@ -203,6 +203,11 @@ test('command line', async (t) => {
   })
   await t.test('works through a symlink', () => {
     assert.match(execFileSync(process.execPath, [join(root, 'linked.mjs'), join(root, 'app')], { encoding: 'utf8' }), /^1 lead/)
+  })
+  await t.test('can be imported by a script read from stdin', () => {
+    const input = `import { scanText } from "${pathToFileURL(SCAN).href}"\nconsole.log(scanText('Only 2 left')[0].pattern)`
+    const output = execFileSync(process.execPath, ['--input-type=module', '-'], { input, encoding: 'utf8' })
+    assert.equal(output.trim(), 'unbacked-scarcity')
   })
   await t.test('explains bad input', () => {
     for (const args of [[], ['--fix', root], [join(root, 'missing')]]) {

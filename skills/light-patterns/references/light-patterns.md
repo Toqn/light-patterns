@@ -17,7 +17,7 @@ For consent, upsells and any yes or no.
 
 - **Do:** put the options on the same screen, in the same size and style, with the same number of steps. Label each with what it does.
 - **Example:** `[Accept all] [Reject all]`, then a link, "Choose by purpose". `[Add insurance, €12] [Continue without insurance]`
-- **Evidence:** in a cookie field experiment, the best site-by-site design left no option hidden [farronato-2025].
+- **Evidence:** in a US experiment, moving either "Accept all" or "Reject all" off the first screen made people much less likely to choose it [farronato-2025]. Equal styling is a design judgement.
 - **Turns dark when:** you make the "wrong" answer harder to protect people from themselves. That works too [grassl-2021], but it's still a push, and it can get you clicks nobody thought about.
 
 ### ask-plainly
@@ -26,7 +26,7 @@ For anything you're tempted to preselect.
 
 - **Do:** ask one question, worded positively, with nothing selected and every answer a full option. Require an answer only if you can't continue without one.
 - **Example:** "Email you about sales?" `( ) Yes  ( ) No`
-- **Evidence:** making people choose raised retirement plan enrolment by 28 points over waiting for them to opt in [carroll-2009].
+- **Evidence:** making people choose raised initial retirement plan enrolment by 28 percentage points over waiting for them to opt in [carroll-2009].
 - **Turns dark when:** you ask so often that people click to make it stop.
 
 ### protective-default
@@ -44,7 +44,7 @@ For any question you might ask twice.
 
 - **Do:** offer a real "No". Store it and honour it on every device. Ask again only when something that matters has changed, and say what. Keep one place to change it.
 - **Example:** `[Turn on] [No, don't ask again]`
-- **Evidence:** design judgement. EU law names repeated requests as a problem (see [law.md](law.md)).
+- **Evidence:** design judgement. Article 25 of the EU Digital Services Act names repeated requests as a topic for guidance on covered platforms (see [law.md](law.md)).
 - **Turns dark when:** the yes lasts for ever and the no expires.
 
 ### ask-in-context
@@ -60,18 +60,18 @@ For permissions, personal data and accounts.
 
 For stock, demand, deadlines, discounts, reviews and recommendations.
 
-- **Do:** tie the claim to live data, and say what it counts and when it was updated. Set deadlines on the server, the same for everyone, and let them end. If you can't back it up, leave it out.
+- **Do:** tie the claim to live data, and say what it counts and when it was updated. Enforce deadlines on the server. For a personal offer, say when the clock starts and keep the expiry fixed across visits. If you can't back it up, leave it out.
 - **Example:** "3 left in size M, updated 10:42." "Sale ends Sunday 17 January, 23:59 CET." "4.1 from 212 verified orders. Read the 14 one-star reviews."
-- **Evidence:** false versions work, at the buyer's expense [akesson-2023] [ngwe-2018].
+- **Evidence:** fake reviews steered buyers towards worse products [akesson-2023]. At one retailer, higher list prices went with higher estimated willingness to pay [ngwe-2018].
 - **Turns dark when:** a true fact is used to rush people, such as a real countdown that fills the screen.
 
 ### both-sides
 
 For benefits, risks, health and money.
 
-- **Do:** show gains and costs in the same spot and size. Use counts out of the same total. Say what isn't known.
-- **Example:** "Out of 1,000 people, 2 get this without the treatment and 1 with it. About 30 get side effects."
-- **Evidence:** counts raised correct risk judgements from about 4% to 24% [mcdowell-2017]. Most people still got it wrong, so add a plain-language takeaway.
+- **Do:** show gains and costs in the same spot and size. Give the starting risk and the risk with the change, using the same denominator and time period. Say what isn't known.
+- **Example:** "Over one year, 2 in 1,000 people have this complication without treatment and 1 in 1,000 with treatment." Give the same comparison for side effects when available.
+- **Evidence:** in health studies, giving only the relative reduction made benefits look larger [akl-2011]. For tasks that involve combining probabilities, counts can also show how groups overlap [mcdowell-2017].
 - **Turns dark when:** false balance hides a clear answer.
 
 ### match-to-needs
@@ -91,7 +91,7 @@ For any price.
 
 - **Do:** include every mandatory charge the first time a price appears. List extras as extras. Show real money next to any in-app currency.
 - **Example:** "€64 total (ticket €52, booking fee €12)"
-- **Evidence:** late fees made people spend about 21% more and compare less well [blake-2021]. Going first may cost revenue, so tell the team that.
+- **Evidence:** on StubHub, showing fees at checkout raised revenue per visitor by about 21%. Among buyers, the spending difference was about 5% [blake-2021]. Showing the total upfront may cost revenue.
 - **Turns dark when:** the total is there, but smaller than a "from" price.
 
 ### honest-renewal
@@ -109,7 +109,7 @@ For cancelling, unsubscribing, downgrading and deleting.
 
 - **Do:** let people leave where they joined, in no more steps. Say what stops, when, and what happens to their data. Offer an export. Put at most one alternative, such as a pause, on the same screen as the cancel button. Confirm by email.
 - **Example:** "You keep access until 31 May. We delete your files after 90 days. Download them now." `[Cancel plan] [Keep plan]`
-- **Evidence:** obstruction works [schaffner-2026], and regulators in the EU, UK and US are acting on it (see [law.md](law.md)).
+- **Evidence:** card data link active renewal to more cancellations [einav-2025]. Matching the steps to join and leave is a design judgement. Check the rules for the product and country (see [law.md](law.md)).
 - **Turns dark when:** the exit survey is required.
 
 ## Attention and goals
@@ -120,7 +120,7 @@ For feeds, video, games and lists.
 
 - **Do:** give things an end. Leave autoplay off until someone turns it on. Show how long something takes before it starts.
 - **Example:** "That's everything since yesterday." `[Older posts]`
-- **Evidence:** turning autoplay off cut viewing by 21 minutes a day [schaffner-2025]. Lists and "already read" labels made people zone out less [baughan-2022]. Both studies were small.
+- **Evidence:** in a Netflix experiment, daily viewing rose by 21 minutes less with autoplay off than with it on [schaffner-2025]. Users of a Twitter app reported zoning out less with features including lists and "already read" labels [baughan-2022]. Both studies were small.
 - **Turns dark when:** the "stop" is a three-second countdown to the next episode.
 
 ### self-set-limits
@@ -129,7 +129,7 @@ For anything people say they use or spend on more than they'd like.
 
 - **Do:** let people choose the limit and the pause. At the moment of temptation, make backing out the easy option. Let them change the limit, but not in the same moment.
 - **Example:** "You asked for a pause here." `[Close] [Open anyway]`
-- **Evidence:** self-set limits cut use substantially [allcott-2022]. With a pause people had chosen, they backed out 36% of the time [gruning-2023].
+- **Evidence:** self-set limits cut use substantially [allcott-2022]. In a separate study, people who kept using a pause app for six weeks backed out of 36% of attempts to open selected apps [gruning-2023].
 - **Turns dark when:** the tool exists for show. The European Commission found TikTok's screen-time limits didn't help people manage their time (see [law.md](law.md)).
 
 ### plan-it
@@ -165,7 +165,7 @@ For notifications, badges and email.
 
 - **Do:** notify people about things they asked for or that another person did. Offer a summary at a time they pick. Let them stop each kind in one tap, and all of them in one more.
 - **Example:** "Direct messages right away. Everything else at 18:00."
-- **Evidence:** contested. Three batches a day helped in one experiment [fitz-2019]. In another, a week without notifications didn't change phone use, and people feared missing out more [dekker-2025]. So ask people what they want.
+- **Evidence:** people reported better mood with three batches a day [fitz-2019]. Turning notifications off entirely increased fear of missing out in a separate experiment that found no clear change in phone use [dekker-2025]. Ask people what they want.
 - **Turns dark when:** there are so many categories that nobody can turn them all off.
 
 ## Trust
@@ -176,7 +176,7 @@ For AI or algorithmic advice on health, money, hiring, safety or shipped code.
 
 - **Do:** ask for the person's own view before showing the system's. Show sources, how unsure it is, and what would change the answer. Make disagreeing as easy as accepting.
 - **Example:** "What's your read?" Then: "The model says high risk, mainly because of the late payments. It was wrong in 1 of 8 similar cases last quarter." Use only error rates you've measured.
-- **Evidence:** it reduced over-reliance, but people liked it least [bucinca-2021]. Save it for high stakes.
+- **Evidence:** a study comparing several ways to prompt reflection found less reliance on wrong AI advice. People gave the most effective designs the lowest ratings [bucinca-2021]. Save the extra step for high stakes.
 - **Turns dark when:** overruling the system means extra paperwork.
 
 ### candid-assistant

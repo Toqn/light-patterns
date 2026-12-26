@@ -126,7 +126,7 @@ export const patterns = {
     ],
   },
   'fake-deadline': {
-    check: 'Is the deadline set on the server and the same for everyone, and does the offer really end?',
+    check: 'What starts the clock, does the deadline survive a reload, and does the offer really end?',
     rules: [
       {
         find: /(?:Date\.now\(\)|new Date\(\)\.getTime\(\)|\+\s*new Date\(\)|(?:moment|dayjs)\(\))\s*(?:\+|\.(?:add|endOf)\()|\badd(?:Minutes|Hours|Days)\(\s*new Date\(\)/g,
@@ -408,6 +408,7 @@ function main(args) {
   return 0
 }
 
-if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
+// Node uses "-" as the entry point when the importing script comes from stdin.
+if (process.argv[1] && process.argv[1] !== '-' && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   process.exitCode = main(process.argv.slice(2))
 }
