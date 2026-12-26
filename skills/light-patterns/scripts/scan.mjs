@@ -408,6 +408,7 @@ function main(args) {
   return 0
 }
 
-if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
+// Node uses "-" as the entry point when the importing script comes from stdin.
+if (process.argv[1] && process.argv[1] !== '-' && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   process.exitCode = main(process.argv.slice(2))
 }
