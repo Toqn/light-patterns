@@ -39,6 +39,17 @@ test('SKILL.md follows the Agent Skills format', () => {
   assert.ok(skill.split('\n').length < 500)
 })
 
+test('the documented install command points to the plugin that ships the skill', () => {
+  const plugin = JSON.parse(read('.claude-plugin/plugin.json'))
+  const marketplace = JSON.parse(read('.claude-plugin/marketplace.json'))
+  const entry = marketplace.plugins.find(({ name }) => name === plugin.name)
+  assert.ok(entry, `marketplace is missing ${plugin.name}`)
+  assert.equal(entry.source, './')
+  assert.ok(read('README.md').includes(`/plugin install ${plugin.name}@${marketplace.name}`))
+  assert.equal(plugin.name, skill.match(/^name: (.+)$/m)[1])
+  assert.equal(plugin.license, skill.match(/^license: (.+)$/m)[1])
+})
+
 test('every dark pattern has its parts and a light pattern to replace it', () => {
   for (const [name, text] of Object.entries(dark)) {
     for (const part of ['Looks like', 'Leans on', 'Fine when', 'Instead']) assert.ok(text.includes(`- **${part}:**`), `${name} lacks "${part}"`)
